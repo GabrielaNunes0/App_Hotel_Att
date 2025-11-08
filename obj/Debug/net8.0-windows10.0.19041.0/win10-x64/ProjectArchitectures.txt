@@ -1,0 +1,1 @@
+C:\Users\bibi\source\repos\AppHotel\AppHotel.csproj;x64
